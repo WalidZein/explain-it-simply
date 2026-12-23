@@ -16,6 +16,12 @@
     setPath(q === 'chatgpt' || q === 'claude' ? q : get('simply-app') === 'chatgpt' ? 'chatgpt' : 'claude');
     all('.switch button').forEach(function (b) { b.addEventListener('click', function () { setPath(b.dataset.set); }); });
 
+    /* our agreement */
+    var sign = document.querySelector('.sign'), yes = sign.textContent;
+    var setSign = function (on) { sign.setAttribute('aria-pressed', String(on)); sign.textContent = on ? '✓ ' + sign.dataset.done : yes; };
+    setSign(get('simply-agree') === '1');
+    sign.addEventListener('click', function () { var on = sign.getAttribute('aria-pressed') !== 'true'; setSign(on); put('simply-agree', on ? '1' : '0'); });
+
     /* the topic goes straight into every copy of the prompt */
     var input = document.getElementById('topic'), slots = all('.slot');
     slots.forEach(function (s) { s.dataset.empty = s.textContent; });

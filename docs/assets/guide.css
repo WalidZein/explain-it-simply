@@ -59,6 +59,14 @@ p{text-wrap:pretty}
 .toc a{display:grid;place-items:center;min-height:48px;text-align:center;text-decoration:none;font-size:14.5px;line-height:1.2;color:var(--ink-2)}
 .toc a:hover{color:var(--ice-2)}
 
+/* the agreement */
+.agree{--accent:var(--mint);margin-top:32px;padding:22px 18px 20px}
+.agree h2{margin:0 0 8px;font-size:clamp(26px,6.6vw,34px);line-height:1.25}
+.agree p{margin:0 0 12px;color:var(--ink-2)}
+.sign{all:unset;cursor:pointer;box-sizing:border-box;min-height:46px;padding:0 26px;border-radius:999px;font:600 16px/46px Alexandria,sans-serif;background:var(--mint);color:#04140d}
+.sign:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sign[aria-pressed="true"]{background:transparent;color:var(--mint);box-shadow:inset 0 0 0 1.5px currentColor}
+
 /* parts */
 .part{padding:52px 0 8px}
 .part.two{--accent:var(--clay)}
