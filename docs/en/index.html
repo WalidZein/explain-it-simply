@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-copy="Copy" data-copied="Copied" data-fail="Select the text and copy it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explain it simply: two prompts for Claude and ChatGPT</title>
+<meta name="description" content="Two prompts to copy. One makes Claude or ChatGPT answer in short, simple words. The other explains any topic with pictures.">
+<meta name="theme-color" content="#050914">
+<meta property="og:title" content="Explain it simply">
+<meta property="og:description" content="Two prompts to copy: short answers, and answers with pictures.">
+<meta property="og:image" content="https://walidzein.github.io/explain-it-simply/assets/img/share.jpg">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;family=Handjet:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body data-path="claude">
+
+<header class="wrap">
+  <div class="top"><a class="px" href="../?choose">Explain it simply</a><a href="../ar/" lang="ar" hreflang="ar">العربية</a></div>
+  <div class="cover">
+    <div class="holo" data-holo="brain"><img src="../assets/img/brain.webp" alt="" width="600" height="600"></div>
+    <h1>Does your brain hurt?</h1>
+    <p>Copy these two prompts. One gives you short, simple answers. The other explains any topic with pictures.</p>
+    <p class="ask">Choose your app:</p>
+    <div class="switch" role="group" aria-label="Choose your app">
+      <button type="button" data-set="claude" aria-pressed="true">Claude</button>
+      <button type="button" data-set="chatgpt" aria-pressed="false">ChatGPT</button>
+    </div>
+    <nav class="cards" aria-label="The two prompts">
+      <a class="glass" href="#simple"><b>1</b>Simple answers</a>
+      <a class="glass" href="#visual"><b>2</b>Visual answers</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="toc" aria-label="On this page">
+  <div class="wrap"><a href="#simple">Simple</a><a href="#visual">Visual</a><a href="#example">Example</a><a href="#sources">Sources</a></div>
+</nav>
+
+<main class="wrap">
+
+<section class="part" id="simple">
+  <div class="head"><div class="n" aria-hidden="true">1</div><h2>Simple answers</h2><p>You set this up one time. It works in all your chats.</p></div>
+  <ol class="steps">
+    <li>
+      <h3>Copy the prompt</h3>
+      <div class="prompt glass"><div class="bar"><span>Simple answers</span><button class="copy" type="button" aria-label="Copy the simple answers prompt">Copy</button></div><pre><q class="src">It's been a long day and my brain is fried, talk to me like I'm 5.
+
+Small words, short sentences, short paragraphs. If you have to use a big word, explain it right after. Only return what's actually necessary.</q>
+
+If you did a task for me: <q class="src">just tell me what you did, did it work, what do I do now.
+
+If I have to decide something: 2 options max, the context I need to pick fast, and which one you'd go with.</q>
+
+Keep names, numbers, links and commands exact. <q class="src">I have no brain cells left for the rest.</q>
+
+Answer in the language I write in. If I ask for more detail, give me more detail.</pre></div>
+      <p class="key"><span><i>Blue:</i> words by Lydia Hallie from Anthropic.</span><span>White: added for this guide, so it works in every chat.</span></p>
+      <details class="claude"><summary>Do you use Claude Code? Take the original</summary><div class="in">
+        <p>Lydia uses it as a Claude Code output style. Save this file as <span class="ltr">~/.claude/output-styles/eli5.md</span>. Then run <span class="ltr">/config</span> and select <strong>Output style</strong>.</p>
+        <div class="prompt glass"><div class="bar"><span class="ltr">eli5.md</span><button class="copy" type="button" aria-label="Copy the original file">Copy</button></div><pre>---
+name: ELI5
+description: keep it simple pls
+keep-coding-instructions: true
+---
+
+It's been a long day and my brain is fried, talk to me like I'm 5.
+
+Small words, short sentences, short paragraphs. If you have to use
+a big word, explain it right after. Only return what's actually necessary.
+
+Just tell me what you did, did it work, what do I do now.
+
+If I have to decide something: 2 options max, the context I need to pick fast,
+and which one you'd go with.
+
+Keep paths and commands exact. I have no brain cells left for the rest.</pre></div>
+      </div></details>
+    </li>
+    <li>
+      <h3>Open your instructions</h3>
+      <dl class="where claude">
+        <div><dt>On a computer</dt><dd>Select your initials at the bottom left. Then <strong>Settings</strong> › <strong>Your Claude</strong>. Find <strong>Instructions</strong>.</dd></div>
+        <div><dt>On a phone</dt><dd>Open the side menu. Tap the gear, or your initials or photo, to open <strong>Settings</strong>. Then look for <strong>Your Claude</strong> › <strong>Instructions</strong>.</dd></div>
+      </dl>
+      <p class="note claude">In the older layout, it is <strong>Account</strong> › <strong>Instructions for Claude</strong>. If you do not find it on your phone, open claude.ai in the browser. The instructions are for your whole account.</p>
+      <dl class="where chatgpt">
+        <div><dt>On a computer</dt><dd>Open <strong>Settings</strong> › <strong>Personalization</strong>. Under <strong>Custom instructions</strong>, select <strong>ChatGPT</strong>. If the app asks, select <strong>Enable custom instructions</strong>.</dd></div>
+        <div><dt>On a phone</dt><dd>Open <strong>Settings</strong> › <strong>Customize ChatGPT</strong>. Make sure that <strong>Enable customization</strong> is on.</dd></div>
+      </dl>
+    </li>
+    <li>
+      <h3>Paste the prompt</h3>
+      <p>If you already have instructions there, keep them. Paste the prompt below them.</p>
+      <p class="claude">Paste it in the <strong>Instructions</strong> box. If you see a save button, select it.</p>
+      <p class="chatgpt">On a computer, paste it in <strong>ChatGPT instructions</strong> and select <strong>Save</strong>. On a phone, paste it in the <strong>Custom Instructions</strong> field.</p>
+      <p class="note chatgpt">This works on all plans. On the free plan, your old instructions and this prompt together must be under 1,500 characters. This prompt is about 600.</p>
+    </li>
+    <li>
+      <h3>Try it</h3>
+      <p>Start a new chat and send this question. The answer must be short, with small words.</p>
+      <div class="prompt glass"><div class="bar"><span>Test</span><button class="copy" type="button" aria-label="Copy the test question">Copy</button></div><pre>What is an API?</pre></div>
+      <p class="note">Do you want a long answer one time? Write: “Give me more detail.”</p>
+    </li>
+  </ol>
+</section>
+
+<section class="part two" id="visual">
+  <div class="holo eye" data-holo="eye"><img src="../assets/img/eye.webp" alt="" width="1240" height="698" loading="lazy"></div>
+  <div class="head"><div class="n" aria-hidden="true">2</div><h2>Visual answers</h2><p>The AI draws you a page with pictures. You read less and see more.</p></div>
+  <ol class="steps">
+    <li>
+      <h3>Write a topic or tap an example. Then copy.</h3>
+      <div class="prompt glass">
+        <div class="topic"><label for="topic">What do you want to understand?</label><input id="topic" type="text" maxlength="200" autocomplete="off" enterkeyhint="done" placeholder="Write your topic here">
+          <div class="chips" role="group" aria-label="Example topics"><button type="button">How inflation works</button><button type="button">How gravity works</button><button type="button">What happens when I open a website (DNS)</button><button type="button">How a vaccine works</button><button type="button">How a loan and its interest work</button></div></div>
+        <div class="bar"><span>Visual answer</span><button class="copy" type="button" aria-label="Copy the visual answer prompt">Copy</button></div><pre>Topic: <span class="slot">[write your topic here]</span>
+
+<q class="src">Explain like I'm someone who knows nothing about this topic, using a HTML artifact with big pictures and few words.</q>
+
+Build the page like this:
+1. Start with the whole idea in one short sentence and one big picture.
+2. Pick one comparison from daily life. Use it in the pictures from start to end.
+3. Then make 3 to 5 steps. Each step has one picture and one or two short sentences. Each picture shows something new.
+4. Every picture must show what changes and why. Leave out anything that does not help me understand.
+5. Put one slider or button next to a picture. When I use it, the picture changes. Start it at a value where the change is easy to see.
+6. Tell me where the comparison stops being true.
+7. End with one question to check that I understood. Show the answer after I tap.
+
+Rules:
+- Use small words. If you need a hard word, explain it right there.
+- Use facts you are sure about. If a number is only an example, say so. Numbers in the text must match the picture.
+- Draw the pictures with SVG. Write names on the picture, big enough to read on a phone.
+- Make it work on a phone: big text, strong contrast, large buttons, nothing cut off, no sideways scrolling.
+- Put everything in one HTML file. No outside images, fonts or libraries.
+- Use the language of my topic. For Arabic, lay out the page and the order of the steps from right to left.
+- Before you finish, check the page: no text on top of other text, and every button works.
+<span class="claude">- Make it an artifact that I can open again later.</span><span class="chatgpt">- Give me the artifact as one complete HTML code block, so I can open it with Preview.</span></pre></div>
+      <p class="key"><span><i>Blue:</i> the prompt by Thariq Shihipar from Anthropic.</span><span>White: added for this guide.</span></p>
+    </li>
+    <li>
+      <h3>Send it in a new chat</h3>
+      <div class="claude">
+        <p>This works on all plans, also the free plan. If Claude sends only text, turn on <strong>Settings</strong> › <strong>Capabilities</strong> › <strong>Create and edit files</strong>. Then send the prompt again.</p>
+        <p class="note">In the older layout, the name is <strong>Code execution and file creation</strong>. On a phone, open the side menu and tap the gear to find Settings.</p>
+      </div>
+      <p class="chatgpt">You do not need to turn anything on. The page takes longer than a normal answer.</p>
+    </li>
+    <li>
+      <h3>Open the page</h3>
+      <dl class="where claude">
+        <div><dt>On a computer</dt><dd>The page opens next to the chat. It is an artifact: a page that Claude makes and saves for you.</dd></div>
+        <div><dt>On a phone</dt><dd>Open the page from the chat, or find it in the <strong>Artifacts</strong> tab.</dd></div>
+      </dl>
+      <div class="chatgpt">
+        <p>If you see code, select <strong>Preview</strong> to open the page. Sometimes the page opens in the chat by itself.</p>
+        <p class="note">Preview depends on your device, plan and model. If you see only code on your phone, open the same chat on a computer at chatgpt.com.</p>
+      </div>
+    </li>
+    <li>
+      <h3>Make it better</h3>
+      <p>The first page is a draft. Send one of these in the same chat.</p>
+      <div class="prompt glass"><div class="bar"><span>Too many words</span><button class="copy" type="button" aria-label="Copy the shorter message">Copy</button></div><pre>Cut the words in half. Make the pictures bigger. Keep the same topic.</pre></div>
+      <div class="prompt glass"><div class="bar"><span>One part is not clear</span><button class="copy" type="button" aria-label="Copy the unclear part message">Copy</button></div><pre>I do not understand step [number]. Draw only that step again, with a different comparison from daily life.</pre></div>
+    </li>
+  </ol>
+</section>
+
+<section class="part ex" id="example">
+  <h2>What you get</h2>
+  <div class="shot glass"><img src="../assets/img/example-en.webp" alt="The example page. The title is Same money. Less bread. The same 100 pounds buys 10 loaves now and 5 loaves later." width="600" height="1000" loading="lazy">
+    <div><p>Claude made this page with the prompt above. The topic was “How inflation works”.</p><p>In the first draft, the words on the pictures were too small. So the prompt now asks for text that you can read on a phone.</p><a class="go" href="../example/en/">Open the example</a></div></div>
+</section>
+
+<section class="part" id="help">
+  <h2>Is a step not clear?</h2>
+  <p style="color:var(--ink-2)">Copy this message. Fill in the brackets and send it to your AI. You can also send a picture of your screen.</p>
+  <div class="prompt glass"><div class="bar"><span>Ask your AI</span><button class="copy" type="button" aria-label="Copy the question message">Copy</button></div><pre>Read this guide: https://walidzein.github.io/explain-it-simply/en/
+I use <span class="claude">Claude</span><span class="chatgpt">ChatGPT</span>. I am at part [1 or 2], step [number].
+My question: [write your question here]</pre></div>
+</section>
+
+<section class="part" id="sources">
+  <h2>Where the prompts come from</h2>
+  <ul class="src-list">
+    <li><b>Simple answers</b>From <a href="https://x.com/lydiahallie/status/2080378470111256907">a post by Lydia Hallie</a>, who works at Anthropic. The prompt is in the picture of the post. This guide changes it a little: Lydia wrote it for coding, and this one is for every chat.</li>
+    <li><b>Visual answers</b>The blue sentence is from <a href="https://x.com/trq212/status/2090884854590382515">a post by Thariq Shihipar</a>, who works on Claude Code at Anthropic. It is also <a href="https://github.com/anthropics/claude-plugins-community/tree/main/eli5">a Claude plugin</a>. The other rules were added for this guide. Some ideas come from <a href="https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html">Thariq's article about HTML pages</a>.</li>
+    <li><b>The menu names</b>Checked on 22 December 2026 in the help pages: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">Claude instructions</a>, <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">Claude artifacts</a>, <a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">ChatGPT custom instructions</a>, <a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">ChatGPT code blocks</a>. The apps change often, so a name can be different for you.</li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>Made by Walid Zein. Not an official Anthropic or OpenAI page.</p>
+  <p>Brain: FreeSurfer fsaverage and SUITPy. Apple, duck and camera: Poly Haven, CC0. <a href="https://github.com/WalidZein/explain-it-simply">Code and licences</a></p>
+</div></footer>
+<script src="../assets/guide.js"></script>
+</body>
+</html>

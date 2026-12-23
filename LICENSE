@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 Walid Zein
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This licence covers the code and the text written for this guide. It does not
+cover these parts:
+
+- docs/assets/holo/brain.bin and the pictures made from it: a simplified
+  version of the FreeSurfer "fsaverage" cortex (FreeSurfer Software License
+  Agreement, licenses/FreeSurfer-LICENSE.txt) and of the SUITPy cerebellum
+  (MIT, licenses/SUITPy-LICENSE.txt). It is decoration, not for clinical use.
+- docs/assets/holo apple, duck and camera files: simplified Poly Haven models
+  (food_apple_01, rubber_duck_toy, Camera_01), CC0.
+- docs/assets/holo/holo.js includes three.js (MIT, licenses/three-LICENSE.txt).
+- The words quoted from Lydia Hallie and Thariq Shihipar belong to them. The
+  guide marks them and links to the originals.

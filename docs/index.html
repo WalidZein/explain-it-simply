@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اشرحهالي ببساطة · Explain it simply</title>
+<meta name="description" content="اتنين prompt جاهزين للنسخ لـ Claude و ChatGPT. Two prompts to copy for Claude and ChatGPT.">
+<meta name="theme-color" content="#050914">
+<meta property="og:title" content="اشرحهالي ببساطة · Explain it simply">
+<meta property="og:description" content="اتنين prompt جاهزين للنسخ لـ Claude و ChatGPT">
+<meta property="og:image" content="https://walidzein.github.io/explain-it-simply/assets/img/share.jpg">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="alternate" hreflang="ar" href="ar/">
+<link rel="alternate" hreflang="en" href="en/">
+<script>
+  // returning visitors go straight to the language they chose; ?choose shows this page again
+  try {
+    var l = localStorage.getItem('simply-lang');
+    if (!/[?&]choose\b/.test(location.search) && (l === 'ar' || l === 'en')) location.replace(l + '/' + location.hash);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;family=Handjet:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/guide.css">
+<style>
+  .home{min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;text-align:center;padding:24px 18px 36px}
+  .home .holo{width:min(74vw,38svh,360px);aspect-ratio:1}
+  .home h1{margin:6px 0 0;font:500 clamp(46px,13vw,84px)/1.12 Handjet,Alexandria,sans-serif;color:var(--ice-2);text-shadow:0 0 26px rgba(120,210,255,.45)}
+  .home h1 span{display:block;font-size:.56em;color:var(--ice)}
+  .home p{margin:22px 0 12px;color:var(--ink-2)}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:430px}
+  .pick a{display:grid;align-content:center;min-height:92px;text-decoration:none;color:var(--ink);font-weight:600;font-size:22px;line-height:1.4}
+  .pick a+a{--accent:var(--clay)}
+  .pick small{font-size:14px;font-weight:400;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<main class="home">
+  <div class="holo" data-holo="brain"><img src="assets/img/brain.webp" alt="" width="600" height="600"></div>
+  <h1>اشرحهالي ببساطة<span lang="en" dir="ltr">Explain it simply</span></h1>
+  <p>اختار اللغة · <span lang="en" dir="ltr">Choose your language</span></p>
+  <nav class="pick" aria-label="Language">
+    <a class="glass" href="ar/" lang="ar" hreflang="ar">العربية<small>دليل بالعربي</small></a>
+    <a class="glass" href="en/" lang="en" hreflang="en" dir="ltr">English<small>Guide in English</small></a>
+  </nav>
+</main>
+<script src="assets/guide.js"></script>
+</body>
+</html>

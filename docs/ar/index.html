@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-copy="انسخ" data-copied="اتنسخ" data-fail="حدّد النص وانسخه بنفسك">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اشرحهالي ببساطة: اتنين prompt لـ Claude و ChatGPT</title>
+<meta name="description" content="اتنين prompt جاهزين للنسخ. واحد يخلّي Claude أو ChatGPT يرد بكلام قصير وسهل، والتاني يشرحلك أي موضوع بالصور.">
+<meta name="theme-color" content="#050914">
+<meta property="og:title" content="اشرحهالي ببساطة">
+<meta property="og:description" content="اتنين prompt جاهزين للنسخ: إجابات قصيرة، وشرح بالصور.">
+<meta property="og:image" content="https://walidzein.github.io/explain-it-simply/assets/img/share.jpg">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;family=Handjet:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body data-path="claude">
+
+<header class="wrap">
+  <div class="top"><a class="px" href="../?choose">اشرحهالي ببساطة</a><a href="../en/" lang="en" hreflang="en">English</a></div>
+  <div class="cover">
+    <div class="holo" data-holo="brain"><img src="../assets/img/brain.webp" alt="" width="600" height="600"></div>
+    <h1>مخك واجعك؟</h1>
+    <p>انسخ الاتنين دول. الأول يخلّي الردود قصيرة وسهلة. والتاني يشرحلك أي موضوع بالصور.</p>
+    <p class="ask">اختار الـ app بتاعك:</p>
+    <div class="switch" role="group" aria-label="اختار الـ app">
+      <button type="button" data-set="claude" aria-pressed="true">Claude</button>
+      <button type="button" data-set="chatgpt" aria-pressed="false">ChatGPT</button>
+    </div>
+    <nav class="cards" aria-label="الاتنين prompt">
+      <a class="glass" href="#simple"><b>1</b>إجابات سهلة</a>
+      <a class="glass" href="#visual"><b>2</b>شرح بالصور</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="toc" aria-label="في الصفحة دي">
+  <div class="wrap"><a href="#simple">إجابات سهلة</a><a href="#visual">بالصور</a><a href="#example">مثال</a><a href="#sources">المصادر</a></div>
+</nav>
+
+<main class="wrap">
+
+<section class="part" id="simple">
+  <div class="head"><div class="n" aria-hidden="true">1</div><h2>إجابات سهلة</h2><p>بتعمل ده مرة واحدة بس، وبيشتغل في كل الشاتات.</p></div>
+  <ol class="steps">
+    <li>
+      <h3>انسخ الـ prompt</h3>
+      <div class="prompt glass"><div class="bar"><span>إجابات سهلة</span><button class="copy" type="button" aria-label="انسخ prompt الإجابات السهلة">انسخ</button></div><pre><q class="src">اليوم طويل ومخي مش شغال، اشرحلي كأني عندي خمس سنين.
+
+كلام سهل، جمل قصيرة، فقرات قصيرة. ولو لازم تستعمل كلام صعب، اشرحه على طول. قول اللي محتاجه بس.</q>
+
+لو عملتلي مهمة: <q class="src">قولّي بس عملت إيه، ونفع ولا لأ، وأعمل إيه دلوقتي.
+
+لو لازم آخد قرار: اختيارين بالكتير، والمعلومات اللي محتاجها عشان أختار بسرعة، وإنت كنت هتختار إيه.</q>
+
+اكتب الأسامي والأرقام واللينكات والأوامر زي ما هي بالظبط. <q class="src">مفيش في مخي مكان لأي حاجة تانية.</q>
+
+رد عليّا باللغة اللي بكتب بيها. ولو طلبت تفاصيل أكتر، اديني تفاصيل أكتر.</pre></div>
+      <p class="key"><span><i>الأزرق:</i> كلام Lydia Hallie من Anthropic، مترجم.</span><span>الأبيض: زيادة للدليل ده، عشان ينفع في كل الشاتات.</span></p>
+      <details><summary>عايزه بالإنجليزي؟</summary><div class="in">
+        <div class="prompt glass" dir="ltr" lang="en"><div class="bar"><span>Simple answers</span><button class="copy" type="button" lang="ar" aria-label="انسخ النسخة الإنجليزي">انسخ</button></div><pre><q class="src">It's been a long day and my brain is fried, talk to me like I'm 5.
+
+Small words, short sentences, short paragraphs. If you have to use a big word, explain it right after. Only return what's actually necessary.</q>
+
+If you did a task for me: <q class="src">just tell me what you did, did it work, what do I do now.
+
+If I have to decide something: 2 options max, the context I need to pick fast, and which one you'd go with.</q>
+
+Keep names, numbers, links and commands exact. <q class="src">I have no brain cells left for the rest.</q>
+
+Answer in the language I write in. If I ask for more detail, give me more detail.</pre></div>
+      </div></details>
+      <details class="claude"><summary>بتستخدم Claude Code؟ خد النسخة الأصلية</summary><div class="in">
+        <p>دي النسخة الأصلية، معمولة output style لـ Claude Code. احفظ الملف ده في <bdi class="ltr">~/.claude/output-styles/eli5.md</bdi>. بعدين شغّل <bdi class="ltr">/config</bdi> واختار <strong><bdi>Output style</bdi></strong>.</p>
+        <div class="prompt glass" dir="ltr" lang="en"><div class="bar"><span>eli5.md</span><button class="copy" type="button" lang="ar" aria-label="انسخ الملف الأصلي">انسخ</button></div><pre>---
+name: ELI5
+description: keep it simple pls
+keep-coding-instructions: true
+---
+
+It's been a long day and my brain is fried, talk to me like I'm 5.
+
+Small words, short sentences, short paragraphs. If you have to use
+a big word, explain it right after. Only return what's actually necessary.
+
+Just tell me what you did, did it work, what do I do now.
+
+If I have to decide something: 2 options max, the context I need to pick fast,
+and which one you'd go with.
+
+Keep paths and commands exact. I have no brain cells left for the rest.</pre></div>
+      </div></details>
+    </li>
+    <li>
+      <h3>افتح الـ instructions</h3>
+      <dl class="where claude">
+        <div><dt>من الكمبيوتر</dt><dd>دوس على أول حروف من اسمك تحت على الشمال. بعدين <strong><bdi>Settings › Your Claude</bdi></strong>. هتلاقي خانة <strong><bdi>Instructions</bdi></strong>.</dd></div>
+        <div><dt>من الموبايل</dt><dd>افتح القايمة الجانبية. دوس على الترس، أو على أول حروف من اسمك أو صورتك، عشان تفتح <strong><bdi>Settings</bdi></strong>. بعدين دوّر على <strong><bdi>Your Claude › Instructions</bdi></strong>.</dd></div>
+      </dl>
+      <p class="note claude">في الشكل القديم اسمها <strong><bdi>Account › Instructions for Claude</bdi></strong>. لو مش لاقيها على الموبايل، افتح <bdi>claude.ai</bdi> من المتصفح. الـ instructions بتتحفظ على حسابك كله.</p>
+      <dl class="where chatgpt">
+        <div><dt>من الكمبيوتر</dt><dd>افتح <strong><bdi>Settings › Personalization</bdi></strong>. تحت <strong><bdi>Custom instructions</bdi></strong> اختار <strong><bdi>ChatGPT</bdi></strong>. لو سألك، دوس <strong><bdi>Enable custom instructions</bdi></strong>.</dd></div>
+        <div><dt>من الموبايل</dt><dd>افتح <strong><bdi>Settings › Customize ChatGPT</bdi></strong>. اتأكد إن <strong><bdi>Enable customization</bdi></strong> شغّالة.</dd></div>
+      </dl>
+    </li>
+    <li>
+      <h3>الصق الـ prompt</h3>
+      <p>لو فيه كلام في الخانة، سيبه والصق الـ prompt تحته.</p>
+      <p class="claude">الصقه في خانة <strong><bdi>Instructions</bdi></strong>. لو لقيت زرار حفظ، دوس عليه.</p>
+      <p class="chatgpt">من الكمبيوتر، الصقه في <strong><bdi>ChatGPT instructions</bdi></strong> ودوس <strong><bdi>Save</bdi></strong>. من الموبايل، الصقه في خانة <strong><bdi>Custom Instructions</bdi></strong>.</p>
+      <p class="note chatgpt">ده شغّال في كل الباقات. في الباقة المجانية، الكلام القديم والـ prompt مع بعض لازم ما يزيدوش عن 1,500 حرف. الـ prompt ده حوالي 500.</p>
+    </li>
+    <li>
+      <h3>جرّبه</h3>
+      <p>افتح شات جديد وابعت السؤال ده. المفروض الرد ييجي قصير وبكلام سهل.</p>
+      <div class="prompt glass"><div class="bar"><span>تجربة</span><button class="copy" type="button" aria-label="انسخ سؤال التجربة">انسخ</button></div><pre>يعني إيه API؟</pre></div>
+      <p class="note">لو عايز تفاصيل أكتر في رد واحد، اكتب: “اديني تفاصيل أكتر.”</p>
+    </li>
+  </ol>
+</section>
+
+<section class="part two" id="visual">
+  <div class="holo eye" data-holo="eye"><img src="../assets/img/eye.webp" alt="" width="1240" height="698" loading="lazy"></div>
+  <div class="head"><div class="n" aria-hidden="true">2</div><h2>شرح بالصور</h2><p>الـ AI بيرسملك صفحة كلها صور. تقرا أقل، وتشوف أكتر.</p></div>
+  <ol class="steps">
+    <li>
+      <h3>اكتب الموضوع أو دوس على مثال، وبعدين انسخ</h3>
+      <div class="prompt glass">
+        <div class="topic"><label for="topic">عايز تفهم إيه؟</label><input id="topic" type="text" maxlength="200" autocomplete="off" enterkeyhint="done" placeholder="اكتب الموضوع هنا" dir="auto">
+          <div class="chips" role="group" aria-label="مواضيع للتجربة"><button type="button">التضخم بيحصل إزاي</button><button type="button">الجاذبية بتشتغل إزاي</button><button type="button">إيه اللي بيحصل لما أفتح موقع (DNS)</button><button type="button">التطعيم بيشتغل إزاي</button><button type="button">القرض وفوايده بيتحسبوا إزاي</button></div></div>
+        <div class="bar"><span>شرح بالصور</span><button class="copy" type="button" aria-label="انسخ prompt الشرح بالصور">انسخ</button></div><pre>الموضوع: <span class="slot">[اكتب الموضوع هنا]</span>
+
+<q class="src">اشرحلي كأني واحد ما يعرفش أي حاجة عن الموضوع ده، في HTML artifact فيه صور كبيرة وكلام قليل.</q>
+
+ابني الصفحة كده:
+1. ابدأ بالفكرة كلها في جملة واحدة قصيرة وصورة واحدة كبيرة.
+2. اختار مثال واحد من الحياة اليومية. امشي بيه في الصور من الأول للآخر.
+3. بعد كده اعمل من 3 لـ 5 خطوات. كل خطوة فيها صورة واحدة وجملة أو اتنين قصيرين. كل صورة تقول حاجة جديدة.
+4. كل صورة لازم تورّيني إيه اللي بيتغيّر وليه. شيل أي حاجة مش بتساعدني أفهم.
+5. حط جنب صورة من الصور زرار أو شريط أحرّكه، والصورة تتغيّر معاه. ابدأه من قيمة التغيير فيها واضح.
+6. قولّي إيه الفرق بين المثال والحقيقة.
+7. اختم بسؤال واحد أتأكد بيه إني فهمت. ورّيني الإجابة بعد ما أدوس.
+
+القواعد:
+- كلام سهل. لو محتاج كلمة صعبة، اشرحها في مكانها.
+- استخدم معلومات إنت متأكد منها. لو الرقم مجرد مثال، قول كده. والأرقام في الكلام لازم تطابق الصورة.
+- ارسم الصور بـ SVG. اكتب الأسامي على الصورة نفسها، بخط يتقري على الموبايل.
+- خلّي الصفحة تشتغل على الموبايل: خط كبير، ألوان واضحة، زراير كبيرة، مفيش حاجة مقصوصة، ومفيش scroll بالعرض.
+- حط كل حاجة في ملف HTML واحد. من غير صور أو خطوط أو مكتبات من بره.
+- اكتب بلغة الموضوع. لو عربي، رتّب الصفحة والخطوات من اليمين للشمال.
+- قبل ما تخلّص، راجع الصفحة: مفيش كلام فوق كلام، وكل زرار شغّال.
+<span class="claude">- اعملها artifact أقدر أفتحه تاني بعدين.</span><span class="chatgpt">- حط الصفحة كاملة في HTML code block واحد، عشان أفتحها بـ Preview.</span></pre></div>
+      <p class="key"><span><i>الأزرق:</i> الـ prompt بتاع Thariq Shihipar من Anthropic، مترجم.</span><span>الأبيض: زيادة للدليل ده.</span></p>
+      <details><summary>عايزه بالإنجليزي؟</summary><div class="in">
+        <p>الموضوع اللي كتبته فوق هيتحط هنا كمان.</p>
+        <div class="prompt glass" dir="ltr" lang="en"><div class="bar"><span>Visual answer</span><button class="copy" type="button" lang="ar" aria-label="انسخ النسخة الإنجليزي">انسخ</button></div><pre>Topic: <span class="slot">[write your topic here]</span>
+
+<q class="src">Explain like I'm someone who knows nothing about this topic, using a HTML artifact with big pictures and few words.</q>
+
+Build the page like this:
+1. Start with the whole idea in one short sentence and one big picture.
+2. Pick one comparison from daily life. Use it in the pictures from start to end.
+3. Then make 3 to 5 steps. Each step has one picture and one or two short sentences. Each picture shows something new.
+4. Every picture must show what changes and why. Leave out anything that does not help me understand.
+5. Put one slider or button next to a picture. When I use it, the picture changes. Start it at a value where the change is easy to see.
+6. Tell me where the comparison stops being true.
+7. End with one question to check that I understood. Show the answer after I tap.
+
+Rules:
+- Use small words. If you need a hard word, explain it right there.
+- Use facts you are sure about. If a number is only an example, say so. Numbers in the text must match the picture.
+- Draw the pictures with SVG. Write names on the picture, big enough to read on a phone.
+- Make it work on a phone: big text, strong contrast, large buttons, nothing cut off, no sideways scrolling.
+- Put everything in one HTML file. No outside images, fonts or libraries.
+- Use the language of my topic. For Arabic, lay out the page and the order of the steps from right to left.
+- Before you finish, check the page: no text on top of other text, and every button works.
+<span class="claude">- Make it an artifact that I can open again later.</span><span class="chatgpt">- Give me the artifact as one complete HTML code block, so I can open it with Preview.</span></pre></div>
+      </div></details>
+    </li>
+    <li>
+      <h3>ابعته في شات جديد</h3>
+      <div class="claude">
+        <p>ده شغّال في كل الباقات، حتى المجانية. لو Claude رد بكلام بس، شغّل <strong><bdi>Settings › Capabilities › Create and edit files</bdi></strong>. وبعدين ابعت الـ prompt تاني.</p>
+        <p class="note">في الشكل القديم اسمها <strong><bdi>Code execution and file creation</bdi></strong>. من الموبايل، افتح القايمة الجانبية ودوس على الترس عشان توصل لـ <bdi>Settings</bdi>.</p>
+      </div>
+      <p class="chatgpt">مش محتاج تشغّل أي حاجة. الصفحة بتاخد وقت أطول من الرد العادي.</p>
+    </li>
+    <li>
+      <h3>افتح الصفحة</h3>
+      <dl class="where claude">
+        <div><dt>من الكمبيوتر</dt><dd>الصفحة بتفتح جنب الشات. اسمها artifact: صفحة Claude بيعملها ويحفظهالك.</dd></div>
+        <div><dt>من الموبايل</dt><dd>افتح الصفحة من الشات، أو هتلاقيها في تاب <strong><bdi>Artifacts</bdi></strong>.</dd></div>
+      </dl>
+      <div class="chatgpt">
+        <p>لو ظهرلك كود، دوس <strong><bdi>Preview</bdi></strong> عشان تفتح الصفحة. ساعات الصفحة بتفتح لوحدها في الشات.</p>
+        <p class="note">الـ <bdi>Preview</bdi> بيعتمد على جهازك وباقتك والموديل. لو شايف كود بس على الموبايل، افتح نفس الشات من الكمبيوتر على <bdi>chatgpt.com</bdi>.</p>
+      </div>
+    </li>
+    <li>
+      <h3>حسّنها</h3>
+      <p>أول صفحة مجرد مسودة. ابعت واحدة من دول في نفس الشات.</p>
+      <div class="prompt glass"><div class="bar"><span>الكلام كتير</span><button class="copy" type="button" aria-label="انسخ رسالة تقليل الكلام">انسخ</button></div><pre>قلّل الكلام للنص. كبّر الصور. خليك في نفس الموضوع.</pre></div>
+      <div class="prompt glass"><div class="bar"><span>جزء مش واضح</span><button class="copy" type="button" aria-label="انسخ رسالة الجزء اللي مش واضح">انسخ</button></div><pre>مش فاهم الخطوة رقم [ ]. ارسم الخطوة دي بس من جديد، بمثال تاني من الحياة اليومية.</pre></div>
+    </li>
+  </ol>
+</section>
+
+<section class="part ex" id="example">
+  <h2>هيطلعلك إيه؟</h2>
+  <div class="shot glass"><img src="../assets/img/example-ar.webp" alt="صفحة المثال. العنوان: نفس الفلوس، عيش أقل. الـ 100 جنيه بتجيب 10 أرغفة دلوقتي و5 بعدين." width="600" height="1000" loading="lazy">
+    <div><p>Claude عمل الصفحة دي بالـ prompt اللي فوق. الموضوع كان “التضخم بيحصل إزاي”.</p><p>في أول نسخة، الكلام على الصور كان صغير. عشان كده الـ prompt بقى بيطلب خط يتقري على الموبايل.</p><a class="go" href="../example/ar/">افتح المثال</a></div></div>
+</section>
+
+<section class="part" id="help">
+  <h2>فيه خطوة مش واضحة؟</h2>
+  <p style="color:var(--ink-2)">انسخ الرسالة دي. اكتب مكان الأقواس وابعتها للـ AI بتاعك. تقدر كمان تبعت صورة من الشاشة.</p>
+  <div class="prompt glass"><div class="bar"><span>اسأل الـ AI</span><button class="copy" type="button" aria-label="انسخ رسالة السؤال">انسخ</button></div><pre>اقرا الدليل ده: <bdi>https://walidzein.github.io/explain-it-simply/ar/</bdi>
+أنا بستخدم <span class="claude">Claude</span><span class="chatgpt">ChatGPT</span>. أنا في الجزء رقم [ ]، الخطوة رقم [ ].
+سؤالي: [اكتب سؤالك هنا]</pre></div>
+</section>
+
+<section class="part" id="sources">
+  <h2>الـ prompts جاية منين؟</h2>
+  <ul class="src-list">
+    <li><b>إجابات سهلة</b>من <a href="https://x.com/lydiahallie/status/2080378470111256907">بوست Lydia Hallie</a> من Anthropic. الـ prompt موجود في صورة البوست. هنا مترجم ومتعدّل شوية: الأصل معمول للبرمجة، والنسخة دي لكل الشاتات.</li>
+    <li><b>شرح بالصور</b>الجملة الزرقا من <a href="https://x.com/trq212/status/2090884854590382515">بوست Thariq Shihipar</a> من فريق Claude Code في Anthropic، ومترجمة. وموجودة كمان <a href="https://github.com/anthropics/claude-plugins-community/tree/main/eli5">كـ plugin لـ Claude</a>. باقي القواعد زيادة للدليل ده. وفيه أفكار من <a href="https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html">مقال Thariq عن صفحات HTML</a>.</li>
+    <li><b>أسامي القوايم</b>اتراجعت يوم 22 ديسمبر 2026 من صفحات المساعدة: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">instructions في Claude</a>، و<a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">artifacts في Claude</a>، و<a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">custom instructions في ChatGPT</a>، و<a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">code blocks في ChatGPT</a>. الـ apps بتتغير كتير، فممكن تلاقي اسم مختلف عندك.</li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>من عمل وليد زين. الصفحة دي مش تبع Anthropic ولا OpenAI.</p>
+  <p>المخ: FreeSurfer fsaverage و SUITPy. التفاحة والبطة والكاميرا: Poly Haven، CC0. <a href="https://github.com/WalidZein/explain-it-simply">الكود والتراخيص</a></p>
+</div></footer>
+<script src="../assets/guide.js"></script>
+</body>
+</html>
