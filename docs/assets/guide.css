@@ -78,7 +78,7 @@ p{text-wrap:pretty}
 strong{font-weight:600;color:var(--ink)}
 .note{font-size:15.5px;color:var(--ink-3)!important}
 
-body[data-path="claude"] .chatgpt,body[data-path="chatgpt"] .claude{display:none}
+body[data-path="claude"] .chatgpt,body[data-path="chatgpt"] .claude{display:none!important}
 
 /* computer and phone paths */
 .where{margin:0 0 14px;display:grid;gap:1px;border-radius:14px;overflow:hidden;background:var(--hair);border:1px solid var(--hair)}
@@ -86,6 +86,16 @@ body[data-path="claude"] .chatgpt,body[data-path="chatgpt"] .claude{display:none
 .where dt{font-weight:600;font-size:15px;color:var(--ice)}
 .where dd{margin:2px 0 0;color:var(--ink-2)}
 @media(min-width:680px){.where{grid-template-columns:1fr 1fr}}
+
+/* app screenshots with numbered pins */
+.fig{margin:0 0 16px}
+.fig .img{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--edge);background:#171717}
+.fig img{display:block;width:100%;height:auto}
+.fig i{font-style:normal;display:grid;place-items:center;border-radius:50%;background:var(--pink);color:#1c0410;font:700 14px/1 Alexandria,sans-serif}
+.fig .pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:26px;height:26px;box-shadow:0 0 0 3px rgba(5,9,20,.85),0 0 16px rgba(255,111,174,.6)}
+.fig ol{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15.5px;color:var(--ink-2)}
+.fig li{display:flex;align-items:center;gap:8px}
+.fig li i{flex:none;width:24px;height:24px}
 
 /* prompts */
 .prompt{margin:0 0 14px}
@@ -115,6 +125,10 @@ summary{cursor:pointer;min-height:50px;padding:12px 16px;font-weight:600;color:v
 details[open] summary{color:var(--ink)}
 .in{padding:2px 14px 2px}
 .in p{color:var(--ink-2);margin:0 0 12px}
+.nb{white-space:nowrap}
+@media(max-width:480px){.fig .pin{width:20px;height:20px;font-size:12px;box-shadow:0 0 0 2px rgba(5,9,20,.85)}}
+.opt{border-color:var(--edge)}
+.opt summary{font-size:18px;line-height:1.5;color:var(--ice-2)}
 
 /* example */
 .shot{display:grid;gap:20px;padding:18px;align-items:center;margin-top:18px}

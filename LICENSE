@@ -32,3 +32,5 @@ cover these parts:
 - docs/assets/holo/holo.js includes three.js (MIT, licenses/three-LICENSE.txt).
 - The words quoted from Lydia Hallie and Thariq Shihipar belong to them. The
   guide marks them and links to the originals.
+- docs/assets/img/claude-*.webp and chatgpt-*.webp: pictures of the Claude and
+  ChatGPT apps, shown to explain the steps. They belong to their owners.

@@ -59,26 +59,6 @@ Keep names, numbers, links and commands exact. <q class="src">I have no brain ce
 
 Answer in the language I write in. If I ask for more detail, give me more detail.</pre></div>
       <p class="key"><span><i>Blue:</i> words by Lydia Hallie from Anthropic.</span><span>White: added for this guide, so it works in every chat.</span></p>
-      <details class="claude"><summary>Do you use Claude Code? Take the original</summary><div class="in">
-        <p>Lydia uses it as a Claude Code output style. Save this file as <span class="ltr">~/.claude/output-styles/eli5.md</span>. Then run <span class="ltr">/config</span> and select <strong>Output style</strong>.</p>
-        <div class="prompt glass"><div class="bar"><span class="ltr">eli5.md</span><button class="copy" type="button" aria-label="Copy the original file">Copy</button></div><pre>---
-name: ELI5
-description: keep it simple pls
-keep-coding-instructions: true
----
-
-It's been a long day and my brain is fried, talk to me like I'm 5.
-
-Small words, short sentences, short paragraphs. If you have to use
-a big word, explain it right after. Only return what's actually necessary.
-
-Just tell me what you did, did it work, what do I do now.
-
-If I have to decide something: 2 options max, the context I need to pick fast,
-and which one you'd go with.
-
-Keep paths and commands exact. I have no brain cells left for the rest.</pre></div>
-      </div></details>
     </li>
     <li>
       <h3>Open your instructions</h3>
@@ -88,18 +68,48 @@ Keep paths and commands exact. I have no brain cells left for the rest.</pre></d
       </dl>
       <p class="note claude">In the older layout, it is <strong>Account</strong> › <strong>Instructions for Claude</strong>. If you do not find it on your phone, open claude.ai in the browser. The instructions are for your whole account.</p>
       <dl class="where chatgpt">
-        <div><dt>On a computer</dt><dd>Open <strong>Settings</strong> › <strong>Personalization</strong>. Under <strong>Custom instructions</strong>, select <strong>ChatGPT</strong>. If the app asks, select <strong>Enable custom instructions</strong>.</dd></div>
+        <div><dt>On a computer</dt><dd>Open <strong>Settings</strong> › <strong>Personalization</strong>. Under <strong>Custom instructions</strong>, find <strong>ChatGPT</strong> and select <strong>Edit</strong>. If the app asks, select <strong>Enable custom instructions</strong>.</dd></div>
         <div><dt>On a phone</dt><dd>Open <strong>Settings</strong> › <strong>Customize ChatGPT</strong>. Make sure that <strong>Enable customization</strong> is on.</dd></div>
       </dl>
+      <figure class="fig claude"><div class="img"><img src="../assets/img/claude-instructions.webp" width="700" height="276" loading="lazy" alt="Claude settings on a computer: Your Claude, with the Instructions box"><i class="pin" aria-hidden="true" style="--x:25%;--y:81.9%">1</i><i class="pin" aria-hidden="true" style="--x:85%;--y:52%">2</i></div><ol><li><i>1</i><span>Select <strong>Your Claude</strong></span></li><li><i>2</i><span>The <strong>Instructions</strong> box</span></li></ol></figure>
+      <figure class="fig chatgpt"><div class="img"><img src="../assets/img/chatgpt-personalization.webp" width="1175" height="380" loading="lazy" alt="ChatGPT settings on a computer: Personalization, with the Custom instructions section"><i class="pin" aria-hidden="true" style="--x:18.5%;--y:87%">1</i><i class="pin" aria-hidden="true" style="--x:91%;--y:20.5%">2</i></div><ol><li><i>1</i><span>Select <strong>Personalization</strong></span></li><li><i>2</i><span>Select <strong>Edit</strong> next to <strong>ChatGPT</strong></span></li></ol></figure>
     </li>
     <li>
       <h3>Paste the prompt</h3>
       <p>If you already have instructions there, keep them. Paste the prompt below them.</p>
       <p class="claude">Paste it in the <strong>Instructions</strong> box. If you see a save button, select it.</p>
-      <p class="chatgpt">On a computer, paste it in <strong>ChatGPT instructions</strong> and select <strong>Save</strong>. On a phone, paste it in the <strong>Custom Instructions</strong> field.</p>
+      <p class="chatgpt">On a computer, paste it in the big box and select <strong>Save</strong>. On a phone, paste it in the <strong>Custom Instructions</strong> field.</p>
+      <figure class="fig chatgpt"><div class="img"><img src="../assets/img/chatgpt-instructions.webp" width="1018" height="435" loading="lazy" alt="The ChatGPT custom instructions page, with an empty box and a Save button"><i class="pin" aria-hidden="true" style="--x:50%;--y:62%">1</i><i class="pin" aria-hidden="true" style="--x:95.6%;--y:20%">2</i></div><ol><li><i>1</i><span>Paste the prompt here</span></li><li><i>2</i><span>Select <strong>Save</strong></span></li></ol></figure>
       <p class="note chatgpt">This works on all plans. On the free plan, your old instructions and this prompt together must be under 1,500 characters. This prompt is about 600.</p>
     </li>
   </ol>
+  <details class="opt"><summary>Don't want it on all the time? Save it as a skill</summary><div class="in">
+    <p>A skill is a saved prompt with a name. It stays off until you ask for it. Skip the steps above. Copy this message and send it in a new chat. Your AI makes the skill for you.</p>
+    <div class="prompt glass"><div class="bar"><span>Make the skill</span><button class="copy" type="button" aria-label="Copy the message that makes the skill">Copy</button></div><pre>Make a skill for me. Name it <bdi class="nb">"simple-answers"</bdi>.
+
+Its description: "Gives answers in very simple words. Use it only when I ask for <bdi class="nb">simple-answers</bdi> by name."
+
+Put these instructions in the skill. Do not change the words:
+
+<q class="src">It's been a long day and my brain is fried, talk to me like I'm 5.
+
+Small words, short sentences, short paragraphs. If you have to use a big word, explain it right after. Only return what's actually necessary.</q>
+
+If you did a task for me: <q class="src">just tell me what you did, did it work, what do I do now.
+
+If I have to decide something: 2 options max, the context I need to pick fast, and which one you'd go with.</q>
+
+Keep names, numbers, links and commands exact. <q class="src">I have no brain cells left for the rest.</q>
+
+Answer in the language I write in. If I ask for more detail, give me more detail.
+
+When it is ready, tell me how to save it and how to use it.</pre></div>
+    <p class="claude">When the card appears, select <strong>Save</strong>. Then write this in any chat: <strong>Use the simple-answers skill.</strong></p>
+    <p class="claude">In Claude Code, send the same message there. After that, the command is <strong>/simple-answers</strong>.</p>
+    <p class="note claude">If Claude cannot make it, open <strong>Settings</strong> › <strong>Capabilities</strong> and turn on <strong>Create and edit files</strong>. In the older layout, it is <strong>Code execution and file creation</strong>.</p>
+    <p class="chatgpt">When ChatGPT asks, install the skill. Then type <strong>@</strong> in a chat and select <strong>simple-answers</strong>.</p>
+    <p class="note chatgpt">Not every plan or app has skills. If yours does not, keep the prompt from step 1 in your notes. Paste it at the start of a chat when you need it.</p>
+  </div></details>
 </section>
 
 <section class="part two" id="visual">
@@ -176,7 +186,7 @@ My question: [write your question here]</pre></div>
   <ul class="src-list">
     <li><b>Simple answers</b>From <a href="https://x.com/lydiahallie/status/2080378470111256907">a post by Lydia Hallie</a>, who works at Anthropic. The prompt is in the picture of the post. This guide changes it a little: Lydia wrote it for coding, and this one is for every chat.</li>
     <li><b>Visual answers</b>The blue sentence is from <a href="https://x.com/trq212/status/2090884854590382515">a post by Thariq Shihipar</a>, who works on Claude Code at Anthropic. It is also <a href="https://github.com/anthropics/claude-plugins-community/tree/main/eli5">a Claude plugin</a>. The other rules were added for this guide. Some ideas come from <a href="https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html">Thariq's article about HTML pages</a>.</li>
-    <li><b>The menu names</b>Checked on 22 December 2026 in the help pages: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">Claude instructions</a>, <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">Claude artifacts</a>, <a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">ChatGPT custom instructions</a>, <a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">ChatGPT code blocks</a>. The apps change often, so a name can be different for you.</li>
+    <li><b>The menu names</b>Checked on 22 December 2026 in the computer apps (instructions only) and in the help pages: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">Claude instructions</a>, <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">Claude artifacts</a>, <a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">ChatGPT custom instructions</a>, <a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">ChatGPT code blocks</a>, <a href="https://academy.claude.com/courses/claude-101/working-with-skills">Claude skills</a>, <a href="https://learn.chatgpt.com/docs/build-skills">ChatGPT skills</a>. The apps change often, so a name can be different for you.</li>
   </ul>
 </section>
 </main>

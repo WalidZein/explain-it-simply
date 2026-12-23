@@ -72,26 +72,6 @@ Keep names, numbers, links and commands exact. <q class="src">I have no brain ce
 
 Answer in the language I write in. If I ask for more detail, give me more detail.</pre></div>
       </div></details>
-      <details class="claude"><summary>بتستخدم Claude Code؟ خد النسخة الأصلية</summary><div class="in">
-        <p>دي النسخة الأصلية، معمولة output style لـ Claude Code. احفظ الملف ده في <bdi class="ltr">~/.claude/output-styles/eli5.md</bdi>. بعدين شغّل <bdi class="ltr">/config</bdi> واختار <strong><bdi>Output style</bdi></strong>.</p>
-        <div class="prompt glass" dir="ltr" lang="en"><div class="bar"><span>eli5.md</span><button class="copy" type="button" lang="ar" aria-label="انسخ الملف الأصلي">انسخ</button></div><pre>---
-name: ELI5
-description: keep it simple pls
-keep-coding-instructions: true
----
-
-It's been a long day and my brain is fried, talk to me like I'm 5.
-
-Small words, short sentences, short paragraphs. If you have to use
-a big word, explain it right after. Only return what's actually necessary.
-
-Just tell me what you did, did it work, what do I do now.
-
-If I have to decide something: 2 options max, the context I need to pick fast,
-and which one you'd go with.
-
-Keep paths and commands exact. I have no brain cells left for the rest.</pre></div>
-      </div></details>
     </li>
     <li>
       <h3>افتح الـ instructions</h3>
@@ -101,18 +81,48 @@ Keep paths and commands exact. I have no brain cells left for the rest.</pre></d
       </dl>
       <p class="note claude">في الشكل القديم اسمها <strong><bdi>Account › Instructions for Claude</bdi></strong>. لو مش لاقيها على الموبايل، افتح <bdi>claude.ai</bdi> من المتصفح. الـ instructions بتتحفظ على حسابك كله.</p>
       <dl class="where chatgpt">
-        <div><dt>من الكمبيوتر</dt><dd>افتح <strong><bdi>Settings › Personalization</bdi></strong>. تحت <strong><bdi>Custom instructions</bdi></strong> اختار <strong><bdi>ChatGPT</bdi></strong>. لو سألك، دوس <strong><bdi>Enable custom instructions</bdi></strong>.</dd></div>
+        <div><dt>من الكمبيوتر</dt><dd>افتح <strong><bdi>Settings › Personalization</bdi></strong>. تحت <strong><bdi>Custom instructions</bdi></strong> هتلاقي <strong><bdi>ChatGPT</bdi></strong>، دوس <strong><bdi>Edit</bdi></strong> جنبها. لو سألك، دوس <strong><bdi>Enable custom instructions</bdi></strong>.</dd></div>
         <div><dt>من الموبايل</dt><dd>افتح <strong><bdi>Settings › Customize ChatGPT</bdi></strong>. اتأكد إن <strong><bdi>Enable customization</bdi></strong> شغّالة.</dd></div>
       </dl>
+      <figure class="fig claude"><div class="img"><img src="../assets/img/claude-instructions.webp" width="700" height="276" loading="lazy" alt="إعدادات Claude على الكمبيوتر: صفحة Your Claude وفيها خانة Instructions"><i class="pin" aria-hidden="true" style="--x:25%;--y:81.9%">1</i><i class="pin" aria-hidden="true" style="--x:85%;--y:52%">2</i></div><ol><li><i>1</i><span>اختار <strong><bdi>Your Claude</bdi></strong></span></li><li><i>2</i><span>خانة <strong><bdi>Instructions</bdi></strong></span></li></ol></figure>
+      <figure class="fig chatgpt"><div class="img"><img src="../assets/img/chatgpt-personalization.webp" width="1175" height="380" loading="lazy" alt="إعدادات ChatGPT على الكمبيوتر: صفحة Personalization وفيها Custom instructions"><i class="pin" aria-hidden="true" style="--x:18.5%;--y:87%">1</i><i class="pin" aria-hidden="true" style="--x:91%;--y:20.5%">2</i></div><ol><li><i>1</i><span>اختار <strong><bdi>Personalization</bdi></strong></span></li><li><i>2</i><span>دوس <strong><bdi>Edit</bdi></strong> جنب <strong><bdi>ChatGPT</bdi></strong></span></li></ol></figure>
     </li>
     <li>
       <h3>الصق الـ prompt</h3>
       <p>لو فيه كلام في الخانة، سيبه والصق الـ prompt تحته.</p>
       <p class="claude">الصقه في خانة <strong><bdi>Instructions</bdi></strong>. لو لقيت زرار حفظ، دوس عليه.</p>
-      <p class="chatgpt">من الكمبيوتر، الصقه في <strong><bdi>ChatGPT instructions</bdi></strong> ودوس <strong><bdi>Save</bdi></strong>. من الموبايل، الصقه في خانة <strong><bdi>Custom Instructions</bdi></strong>.</p>
+      <p class="chatgpt">من الكمبيوتر، الصقه في الخانة الكبيرة ودوس <strong><bdi>Save</bdi></strong>. من الموبايل، الصقه في خانة <strong><bdi>Custom Instructions</bdi></strong>.</p>
+      <figure class="fig chatgpt"><div class="img"><img src="../assets/img/chatgpt-instructions.webp" width="1018" height="435" loading="lazy" alt="صفحة ChatGPT custom instructions وفيها خانة فاضية وزرار Save"><i class="pin" aria-hidden="true" style="--x:50%;--y:62%">1</i><i class="pin" aria-hidden="true" style="--x:95.6%;--y:20%">2</i></div><ol><li><i>1</i><span>الصق الـ prompt هنا</span></li><li><i>2</i><span>دوس <strong><bdi>Save</bdi></strong></span></li></ol></figure>
       <p class="note chatgpt">ده شغّال في كل الباقات. في الباقة المجانية، الكلام القديم والـ prompt مع بعض لازم ما يزيدوش عن 1,500 حرف. الـ prompt ده حوالي 500.</p>
     </li>
   </ol>
+  <details class="opt"><summary>مش عايزه شغّال طول الوقت؟ احفظه كـ skill</summary><div class="in">
+    <p>الـ skill هي prompt محفوظ وليه اسم، ومش بيشتغل غير لما تطلبه. سيب الخطوات اللي فوق، وانسخ الرسالة دي وابعتها في شات جديد. الـ AI هيعمل الـ skill بدالك.</p>
+    <div class="prompt glass"><div class="bar"><span>اعمل الـ skill</span><button class="copy" type="button" aria-label="انسخ رسالة عمل الـ skill">انسخ</button></div><pre>اعملّي skill جديدة. سمّيها <bdi class="nb">"simple-answers"</bdi>.
+
+الوصف بتاعها: "بترد بكلام سهل جدًا. استخدمها بس لما أطلب <bdi class="nb">simple-answers</bdi> بالاسم."
+
+حط التعليمات دي في الـ skill من غير ما تغيّر الكلام:
+
+<q class="src">اليوم طويل ومخي مش شغال، اشرحلي كأني عندي خمس سنين.
+
+كلام سهل، جمل قصيرة، فقرات قصيرة. ولو لازم تستعمل كلام صعب، اشرحه على طول. قول اللي محتاجه بس.</q>
+
+لو عملتلي مهمة: <q class="src">قولّي بس عملت إيه، ونفع ولا لأ، وأعمل إيه دلوقتي.
+
+لو لازم آخد قرار: اختيارين بالكتير، والمعلومات اللي محتاجها عشان أختار بسرعة، وإنت كنت هتختار إيه.</q>
+
+اكتب الأسامي والأرقام واللينكات والأوامر زي ما هي بالظبط. <q class="src">مفيش في مخي مكان لأي حاجة تانية.</q>
+
+رد عليّا باللغة اللي بكتب بيها. ولو طلبت تفاصيل أكتر، اديني تفاصيل أكتر.
+
+لما تخلص، قولّي أحفظها إزاي وأستخدمها إزاي.</pre></div>
+    <p class="claude">لما يظهر الكارت، دوس <strong><bdi>Save</bdi></strong>. بعد كده اكتب في أي شات: <strong>استخدم الـ skill اللي اسمها <bdi>simple-answers</bdi></strong>.</p>
+    <p class="claude">في Claude Code، ابعت نفس الرسالة هناك. بعدها الأمر هو <strong><bdi class="ltr">/simple-answers</bdi></strong>.</p>
+    <p class="note claude">لو Claude مش عارف يعملها، افتح <strong><bdi>Settings › Capabilities</bdi></strong> وشغّل <strong><bdi>Create and edit files</bdi></strong>. في الشكل القديم اسمها <strong><bdi>Code execution and file creation</bdi></strong>.</p>
+    <p class="chatgpt">لما ChatGPT يسألك، ثبّت الـ skill. بعد كده اكتب <strong><bdi>@</bdi></strong> في الشات واختار <strong><bdi>simple-answers</bdi></strong>.</p>
+    <p class="note chatgpt">الـ skills مش موجودة في كل الباقات والـ apps. لو مش عندك، احفظ الـ prompt بتاع الخطوة 1 في النوتس، والصقه في أول الشات لما تحتاجه.</p>
+  </div></details>
 </section>
 
 <section class="part two" id="visual">
@@ -214,7 +224,7 @@ Rules:
   <ul class="src-list">
     <li><b>إجابات سهلة</b>من <a href="https://x.com/lydiahallie/status/2080378470111256907">بوست Lydia Hallie</a> من Anthropic. الـ prompt موجود في صورة البوست. هنا مترجم ومتعدّل شوية: الأصل معمول للبرمجة، والنسخة دي لكل الشاتات.</li>
     <li><b>شرح بالصور</b>الجملة الزرقا من <a href="https://x.com/trq212/status/2090884854590382515">بوست Thariq Shihipar</a> من فريق Claude Code في Anthropic، ومترجمة. وموجودة كمان <a href="https://github.com/anthropics/claude-plugins-community/tree/main/eli5">كـ plugin لـ Claude</a>. باقي القواعد زيادة للدليل ده. وفيه أفكار من <a href="https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html">مقال Thariq عن صفحات HTML</a>.</li>
-    <li><b>أسامي القوايم</b>اتراجعت يوم 22 ديسمبر 2026 من صفحات المساعدة: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">instructions في Claude</a>، و<a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">artifacts في Claude</a>، و<a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">custom instructions في ChatGPT</a>، و<a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">code blocks في ChatGPT</a>. الـ apps بتتغير كتير، فممكن تلاقي اسم مختلف عندك.</li>
+    <li><b>أسامي القوايم</b>اتراجعت يوم 22 ديسمبر 2026 من الـ apps على الكمبيوتر (الـ instructions بس) ومن صفحات المساعدة: <a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features">instructions في Claude</a>، و<a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">artifacts في Claude</a>، و<a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions">custom instructions في ChatGPT</a>، و<a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt">code blocks في ChatGPT</a>، و<a href="https://academy.claude.com/courses/claude-101/working-with-skills">skills في Claude</a>، و<a href="https://learn.chatgpt.com/docs/build-skills">skills في ChatGPT</a>. الـ apps بتتغير كتير، فممكن تلاقي اسم مختلف عندك.</li>
   </ul>
 </section>
 </main>
